@@ -1,0 +1,5 @@
+machine,resistance_type,in_use_footprint,storage_method,membership_required_for_class_product,source_url
+Concept2 Model D (PM5),Air fan,"8 ft x 24 in (9 x 4 ft recommended)",Splits into two pieces; 25 x 33 x 54 in with standard legs,No,https://rowranklab.com/rowing-machines/
+WaterRower with S4,Water tank,About 82 x 22 in,Stands vertically on tank end (confirm ceiling height),"No, for basic S4 monitor",https://rowranklab.com/rowing-machines/
+Hydrow Arc / Origin,Electromagnetic,About 86 x 25 in,"Optional upright kit, about 25 x 33 x 86 in","Yes, for class library",https://rowranklab.com/rowing-machines/
+Peloton Row,Electronically controlled magnetic,About 94 x 24 in,"Upright wall setup; 8 ft ceiling in literature","Yes, All-Access membership",https://rowranklab.com/rowing-machines/
